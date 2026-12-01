@@ -26,6 +26,44 @@ MediFlow-Simple/
 └── README.md
 ```
 
+---
+
+## 📸 Project Screenshots
+
+The following screenshots are included in the MediFlow capstone report and showcase the public-facing interface and patient journey.
+
+### 1. MediFlow Landing Page
+<p align="center">
+  <img src="mediflow-landing-page.jpg" width="90%" alt="MediFlow Landing Page">
+</p>
+
+### 2. Patient Login
+<p align="center">
+  <img src="mediflow-patient-login.jpg" width="90%" alt="Patient Login">
+</p>
+
+### 3. Patient Registration
+<p align="center">
+  <img src="mediflow-patient-registration.jpg" width="90%" alt="Patient Registration">
+</p>
+
+### 4. Clinician Directory
+<p align="center">
+  <img src="mediflow-clinician-directory.jpg" width="90%" alt="Clinician Directory">
+</p>
+
+### 5. Clinic Information and Specialties
+<p align="center">
+  <img src="mediflow-clinic-information-specialties.jpg" width="90%" alt="Clinic Information and Specialties">
+</p>
+
+### 6. Patient Care Pathway
+<p align="center">
+  <img src="mediflow-care-pathway.jpg" width="90%" alt="MediFlow Patient Care Pathway">
+</p>
+
+---
+
 ## Source review and preserved pages
 
 The supplied ZIP was inspected as the primary source. It contains the Next.js pages, `LandingPage.tsx`, `MediFlow.tsx`, the complete global stylesheet, `lib/data.ts`, the Prisma model, its SQL migration, the seed routine, and Express workflow/authentication code. The source application has these actual route groups:
